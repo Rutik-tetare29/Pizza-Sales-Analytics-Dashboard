@@ -14,7 +14,6 @@
 
 ![Pizza Sales Best and Worst Sellers Dashboard](screenshots/best_worst_dashboard.png)
 
-> **Note:** Keep the screenshot files inside the repository's `screenshots/` folder so GitHub can display them directly in this README.
 
 ---
 
